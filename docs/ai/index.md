@@ -4,6 +4,8 @@ Cloud AI coding assistants are great at hard architectural thinking, yet they bu
 
 We built our AI tooling pillar to solve those exact day-to-day bottlenecks right on your own workstation. Both tools run on pure Python `3.10+` stdlib with zero `pip` dependencies, zero cloud telemetry, and permissive **Apache License 2.0** licensing—so you can run either one standalone or pair them together without locking your workflow into a subscription.
 
+![AI Tooling — How Apprentice and Homunculus Work Together](../assets/images/ai/flowchart_ai_ecosystem.png){ .alch-showcase-img }
+
 ---
 
 ## Active Projects

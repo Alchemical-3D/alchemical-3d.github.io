@@ -4,7 +4,7 @@
 
 **Stretch your cloud AI quota with local file filtering, verified diff reviews, and bounded starter drafts—instant on CPU, and ready to scale with a local GPU.**
 
-![Apprentice Hero Card](../assets/images/ai/apprentice_hero_card.svg){ .alch-diagram-svg }
+![Apprentice — How It Works](../assets/images/ai/flowchart_apprentice.png){ .alch-showcase-img }
 
 ---
 
@@ -13,8 +13,6 @@
 Most of the tokens a cloud AI assistant burns are not spent solving hard design problems. They get chewed up reading huge files just to locate 20 relevant lines, scanning noisy crash logs, or checking routine syntax and unit tests.
 
 Apprentice sits beside your cloud assistant over MCP to handle that heavy lifting locally. It shrinks raw file, diff, and PR payloads by **`86.3%`–`99.4%`** before anything crosses to the cloud, cutting billed cloud quota by **up to `43.0%`** (**up to `57.2%`** uncached input, task-dependent) while verifying every quoted span verbatim on disk in under `1 ms`.
-
-![How Apprentice Works](../assets/images/ai/diagram_how_apprentice_works.svg){ .alch-diagram-svg }
 
 ---
 

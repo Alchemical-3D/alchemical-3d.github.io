@@ -4,7 +4,7 @@
 
 **Stop AI hallucinations, fresh-chat amnesia, and secret leaks with writable Markdown/Obsidian memory, deterministic claim verification, and Copy-on-Write sandboxing.**
 
-![Homunculus Hero Card](../assets/images/ai/homunculus_hero_card.svg){ .alch-diagram-svg }
+![Homunculus — How It Works](../assets/images/ai/flowchart_homunculus.png){ .alch-showcase-img }
 
 ---
 
@@ -13,8 +13,6 @@
 Long-running engineering projects break down fast when every new AI session starts cold. You end up re-explaining locked hardware constraints, watching an assistant re-introduce a bug you solved two weeks ago, or catching fabricated fastener counts and spec numbers buried inside clean-looking prose.
 
 Homunculus fixes that by separating read-only core runtime tooling (`CoreGuard`) from **`100%` writable Markdown and Obsidian project memory** that you own in Git. It indexes your lessons, invariants, and handoffs in under `10 ms` via SQLite FTS5 (with optional `0 VRAM` CPU Nomic embeddings), verifies quantitative claims directly against live workspace files, blocks credential or cross-client leaks, and tests risky scripts inside Copy-on-Write sandboxes.
-
-![How Homunculus Works — Engine-vs-Data Architecture](../assets/images/ai/diagram_how_homunculus_works.svg){ .alch-diagram-svg }
 
 ---
 

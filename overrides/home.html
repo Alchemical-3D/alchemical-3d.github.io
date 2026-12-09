@@ -1,0 +1,34 @@
+{% extends "main.html" %}
+
+{% block tabs %}
+  {{ super() }}
+  <section class="alch-hero" aria-label="Alchemical-3D Hero">
+    <div class="alch-hero__inner">
+      <img
+        class="alch-hero__banner"
+        src="{{ 'assets/images/Alchemical-3D-Banner-Primary.svg' | url }}"
+        alt="Alchemical-3D Primary Brand Banner"
+      />
+      <p class="alch-hero__motto">&ldquo;Transmuting ideas into reality, layer by layer.&rdquo;</p>
+      <p class="alch-hero__lead">
+        Open-source 3D printing hardware and local-first AI engineering tools.
+        We build practical upgrades you actually own — from compressed-air toolheads and CoreXY subsystems
+        to zero-telemetry AI workflows that run on your own desk.
+      </p>
+      <div class="alch-hero__actions">
+        <a class="alch-hero__btn alch-hero__btn--primary" href="{{ 'ai/' | url }}">
+          Explore AI Tooling
+        </a>
+        <a class="alch-hero__btn alch-hero__btn--primary" href="{{ 'hardware/' | url }}">
+          Explore 3D Hardware
+        </a>
+        <a class="alch-hero__btn alch-hero__btn--secondary" href="https://github.com/Alchemical-3D" target="_blank" rel="noopener">
+          GitHub Organization
+        </a>
+        <a class="alch-hero__btn alch-hero__btn--secondary" href="https://discord.gg/aE49DW2xXe" target="_blank" rel="noopener">
+          Join Discord
+        </a>
+      </div>
+    </div>
+  </section>
+{% endblock %}

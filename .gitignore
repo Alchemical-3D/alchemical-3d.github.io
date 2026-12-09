@@ -1,3 +1,9 @@
 .DS_Store
 .idea/
 .vscode/
+.venv/
+site/
+public/
+__pycache__/
+*.pyc
+.cache/

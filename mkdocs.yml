@@ -1,39 +1,119 @@
-site_name: Alchemical 3D
-site_dir: public
+site_name: Alchemical-3D
+site_url: https://alchemical3d.net/
+site_description: >-
+  Open-source 3D printing hardware and local-first AI engineering tools.
+  Transmuting ideas into reality, layer by layer.
+site_author: Alchemical-3D
+copyright: >-
+  Engineered & maintained by Alchemical-3D · Hardware CC BY-NC-SA 4.0 / GPLv3 · Software Apache 2.0
+
+repo_name: Alchemical-3D
+repo_url: https://github.com/Alchemical-3D
+
+theme:
+  name: material
+  custom_dir: overrides
+  logo: assets/images/!Alchemical-3D-Badge-Gradient-PRIMARY.svg
+  favicon: assets/images/alchemical-3d-icon.png
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
 
 nav:
   - Home: index.md
-  - Core Printer: core.md
-  - Pestle Extruder: pestle.md
-  - Retort Filament Dryer: retort.md
+  - AI Tooling:
+      - ai/index.md
+      - Apprentice (Local AI Sidecar): ai/apprentice.md
+      - Homunculus (AI Memory & Verification): ai/homunculus.md
+  - 3D Hardware:
+      - hardware/index.md
+      - Alembic Toolhead: hardware/alembic.md
+      - Pneuma Remote Air: hardware/pneuma.md
+      - A3DP Gantry Assembly: hardware/a3dp-gantry.md
+      - Pestle Rotational Bowden: hardware/pestle.md
+  - Resources:
+      - Maker-Tools & Filament Guide: resources/maker-tools.md
+      - Extras (Calibration Cube): resources/extras.md
+      - Brand & Media Kit: resources/brand.md
+      - Support, Sponsors & Services: resources/partners.md
 
 plugins:
   - search:
       lang: en
       separator: '[\s\-\.]'
-
-# Repository
-repo_name: github.com/Alchemical-3D
-repo_url: https://github.com/Alchemical-3D
-
-theme:
-  name: material
-  logo: assets/images/alchemical-3d-icon.png
-  palette:
-    scheme: slate
-    primary: pink
-    accent: black
-  features:
-    - search.suggest
-    - search.highlight
+  - redirects:
+      redirect_maps:
+        core.md: hardware/index.md
+        pestle.md: hardware/pestle.md
+  - minify:
+      minify_html: true
 
 markdown_extensions:
+  - admonition
   - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_css:
+  - stylesheets/alchemical.css
 
 extra:
-  analytics:
-    provider: google
-    property: G-7CJPBHEEV7
-
-  static_templates:
-    - 404.html
+  generator: false
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/Alchemical-3D
+      name: Alchemical-3D on GitHub
+    - icon: fontawesome/brands/discord
+      link: https://discord.gg/aE49DW2xXe
+      name: Alchemical-3D Discord
+    - icon: fontawesome/solid/cube
+      link: https://www.printables.com/@Alchemical3D_390617
+      name: Alchemical-3D on Printables
+    - icon: fontawesome/brands/x-twitter
+      link: https://twitter.com/Alchemical3D
+      name: Alchemical-3D on X / Twitter
+    - icon: fontawesome/solid/mug-hot
+      link: https://ko-fi.com/alchemical3d
+      name: Support Alchemical-3D on Ko-fi
+    - icon: fontawesome/solid/envelope
+      link: mailto:we@alchemical3d.net
+      name: Email Alchemical-3D

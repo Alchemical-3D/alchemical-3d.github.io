@@ -1,58 +1,142 @@
-# Bringing the future of additive manufacturing into the workshop of makers today.
+---
+title: Alchemical-3D — Open-Source 3D Hardware & Local AI Tooling
+template: home.html
+hide:
+  - navigation
+  - toc
+---
 
-> Alchemical-3D was founded for one purpose, we observed the hobby space had in its own way become stagnant, affording manufacturers the ability to keep supplying the same parts over and over with different names and minor revisions.  Our mission statement is to break this mold, bring more advanced solutions to hobbyists now, while also offering other common sense solutions (and some over-engineered) to problems the community and businesses face today all while existing in the open-source framework.
+# Welcome to Alchemical-3D
 
- ![Alchemical Logo](assets/images/Alchemical-3D-Logo-Gradient-PRIMARY-Transparent-Background.png){: style="height:150px;width:150px"}
+Alchemical-3D started because the consumer 3D printing space had settled into shipping the same recycled parts under new names. We wanted to push past that mold by building practical, open-source engineering upgrades—some straightforward, some shamelessly over-engineered—and putting every file out in the open for makers to build, test, and modify.
 
+Over time, that same engineering mindset grew into a second pillar. Today, Alchemical-3D spans both **local-first AI engineering tools** and **high-performance 3D printing hardware**, built on the same core rule: no lock-in, no telemetry bloat, and full ownership on your own desk.
 
-## Current Projects 
+---
 
-### [Core (3D Printer)](core.md) 
+## AI Engineering & Local Tooling
 
-- 3D printers are diverse and complex machines, with complex problems.  Our Core printer falls in the coreXY category of design.  This printer has been designed from the ground up to manage physical as well as thermal issues we encounter as hobbyists and print farmers.  The goal of this printer is to create a system that is not only easy to build, but affordable to build, while solving as many physical and thermal problems as possible.  We cannot say this will be the cheapest printer in your selection list, but we can say it surely will not be the most expensive.  Core will likely also be the most advanced printer you have on the list.  It is developed to include some of our own and others advanced systems, including Light-Sense, VOC filtration, thermal compensation, resonance compensation, filament width detection, and more.
+Zero-telemetry Python tooling designed to make cloud AI coding assistants faster, cheaper, and verifiable on real engineering work.
 
-### Light-Sense (Laser Triangulation) 
-- (link coming soon)
-- One of the long standing problems the community and industry has faced is the time required to tune and manage printers production results.  Alchemical-3D identified this issue very early in our existence as we all have.   Light-Sense is meant to address the first steps toward the holy grail of printing, pushing a button and letting the printer tune itself.  Light-Sense is well into development and already partially functional while advancing further daily.   Light-Sense's first module Rubedo was on display at MRRF this year in Goshen Indiana, and will again be on display at ERRF this year in Maryland.  One of our developers, Mike has set the foundation to change everything in our space, see the video below.  The display of this hardware at MRRF prompted BTT to give Alchemical-3D the "Big Brain Energy Award" as well!
+<div class="grid cards" markdown>
 
-![Award](assets/images/Award.png)
+-   :material-cog-outline:{ .lg .middle } **Apprentice — Local AI Sidecar** <span class="alch-pill">r1.1.1 Beta</span>
 
-[![Watch the video](https://img.youtube.com/vi/c1hrP0gduRU/default.jpg)](https://youtu.be/c1hrP0gduRU)
+    ---
 
+    Pure Python `3.10+` local helper that filters massive files, diffs, logs, and test runs before anything crosses to the cloud. Starts immediately in `0-GPU` mode on any machine and scales automatically onto local GPUs (`llama.cpp`, LM Studio, or Ollama) while verifying every quote on disk.
 
-### [Retort (Filament Dryer & Storage)](retort.md)
+    [:octicons-arrow-right-24: Explore Apprentice](ai/apprentice.md) · [GitHub](https://github.com/Alchemical-3D/Apprentice)
 
-- Second to the users day to day issues with or setting up filaments, is the age old issue of hygroscopic materials and fused deposition modeling (FDM).  The maker space we exist in has problems that must be solved.  As things are today the options are essentially overpriced dryer/storage solutions that in some cases are even fire hazards or dangerous to ones health (looking at you makers baking that ABS in your kitchen appliances) or otherwise require you to continue spending money on desiccant materials, and still do not do their job well or in a timely manner, and once they are done they provide little long term protection.  This is where Retort comes in and takes over as an affordable, scalable dryer and storage solution.
+-   :material-dna:{ .lg .middle } **Homunculus — AI Memory & Verification** <span class="alch-pill">r1.1.1 Beta</span>
 
-### [Pestle (Hybrid Extruder)](pestle.md) 
+    ---
 
-- There is an endless battle being waged in a war of words and pictures day to day in online venues.  The sides of this battle are Direct Drive and Bowden.   What if there was a middle-ground between the two, where you can keep most of the PA and retraction values from Direct Drive, but also not sacrifice the quality and indifference the Bowden system has to issue #6; all while substantially cutting tool-head mass?  This is where Pestle comes into play.  
+    Portable AI co-engineering framework separating read-only core tooling (`CoreGuard`) from `100%` writable Markdown and Obsidian project memory. Stops cold-start amnesia, generates deterministic `VRF` claim receipts against live files, blocks secret leaks, and sandboxes risky scripts.
 
-- [Pestle Github](https://github.com/Alchemical-3D/Pestle_Rotational_Bowden)
+    [:octicons-arrow-right-24: Explore Homunculus](ai/homunculus.md) · [GitHub](https://github.com/Alchemical-3D/Homunculus)
 
-## Join the conversation, follow our blog, or even contribute!
+</div>
 
-- [DISCORD](https://discord.gg/aE49DW2xXe)
-- [TWITTER](https://twitter.com/Alchemical3D)
-- [GITHUB](https://github.com/Alchemical-3D)
-- [PRINTABLES](https://www.printables.com/@Alchemical3D_390617)
-- [EMAIL](mailto:we@alchemical3d.net)
+---
 
-## Sponsors:
-> Alchemical-3D is extremely appreciative to all of our sponsors and the people who have put time and money into the community.  Please take time to visit these sites and do business with them, you will not find better sources of quality hardware and support.  Many of these sponsors products can be found across other stores as well.
+## 3D Printing Hardware & Maker Ecosystem
 
-### USA
-- [KB-3D](https://kb-3d.com/store/?affp=6182)
-- [FABREEKO](https://www.fabreeko.com/)
+Open-source printer subsystems engineered for lighter toolheads, cleaner airflow, and repeatable mechanical precision.
 
-### EU
-- [3DO](https://3do.dk/)
-- [LINNEO](https://linneo.tech/)
+<div class="grid cards" markdown>
 
-### Worldwide
-- [LDO Motors](http://ldomotors.com/)
+-   :material-flask-outline:{ .lg .middle } **Alembic Toolhead** <span class="alch-pill alch-pill--crimson">Alpha</span>
+
+    ---
+
+    Ultra-lightweight CoreXY toolhead replacing bulky fans with twin formed `5mm OD x 3mm ID` aluminum air tubes. Designed to pair with Pneuma for sharp overhang performance and unobstructed nozzle visibility.
+
+    [:octicons-arrow-right-24: Alembic Details](hardware/alembic.md)
+
+-   :material-weather-windy:{ .lg .middle } **Pneuma Remote Air Cooling** <span class="alch-pill alch-pill--crimson">Alpha</span>
+
+    ---
+
+    Stationary dual-pump pneumatic cooling unit with Klipper macro switching between ambient room air (`pump_cool`) and warm chamber air (`pump_warm`), pulling blower mass completely off the moving gantry.
+
+    [:octicons-arrow-right-24: Pneuma Details](hardware/pneuma.md)
+
+-   :material-axis-arrow:{ .lg .middle } **A3DP Gantry Assembly** <span class="alch-pill">Active</span>
+
+    ---
+
+    Rigid CoreXY gantry platform built around milled aluminum constraint plates, `2GT` `A`/`B` routing (`9mm` idlers and pulleys), `MGN12H` linear rails, and front-mounted incremental belt tensioners.
+
+    [:octicons-arrow-right-24: A3DP Gantry Details](hardware/a3dp-gantry.md)
+
+-   :material-rotate-orbit:{ .lg .middle } **Pestle Rotational Bowden** <span class="alch-pill">Beta</span>
+
+    ---
+
+    Swiveling gantry-mounted extruder built on a round `NEMA 14` motor and `BMG` internals. It rotates dynamically with the toolhead to shorten the PTFE path, dropping Pressure Advance without adding direct-drive weight.
+
+    [:octicons-arrow-right-24: Pestle Details](hardware/pestle.md)
+
+</div>
+
+---
+
+## Workshop Resources & Brand
+
+Reference catalogs, calibration prints, and official vector assets built to support every project in the ecosystem.
+
+<div class="grid cards" markdown>
+
+-   :material-toolbox-outline:{ .lg .middle } **Maker-Tools & Calibration Cube** <span class="alch-pill">Active</span>
+
+    ---
+
+    Curated shop tools, polymer reference breakdowns for engineering filaments, and the `20mm` Alchemical calibration cube for dialing in tolerances before structural builds.
+
+    [:octicons-arrow-right-24: Maker-Tools](resources/maker-tools.md) · [Calibration Cube](resources/extras.md)
+
+-   :material-palette-outline:{ .lg .middle } **Brand & Media Kit** <span class="alch-pill">Active</span>
+
+    ---
+
+    Official SVG, PNG, and PDF marks, locked Alchemical-3D dark and light color palettes, and usage guidelines for videos, build logs, and partner showcases.
+
+    [:octicons-arrow-right-24: Brand & Media Kit](resources/brand.md)
+
+</div>
+
+---
+
+## Community, Sponsors & Support
+
+Everything under Alchemical-3D stays open-source because of community builders, testers, and sponsors who back real hardware prototyping. If our tools or printer parts have helped your workflow, you can [support the project on Ko-fi](https://ko-fi.com/alchemical3d) or pick up hardware through our verified sponsor links.
+
+<div class="grid cards" markdown>
+
+-   :material-account-group-outline:{ .lg .middle } **Join the Community**
+
+    ---
+
+    - [Alchemical-3D Discord](https://discord.gg/aE49DW2xXe)
+    - [GitHub Organization](https://github.com/Alchemical-3D)
+    - [Printables Profile](https://www.printables.com/@Alchemical3D_390617)
+    - [X / Twitter (`@Alchemical3D`)](https://twitter.com/Alchemical3D)
+    - [Email (`we@alchemical3d.net`)](mailto:we@alchemical3d.net)
+
+-   :material-handshake-outline:{ .lg .middle } **Active Sponsors & Partners**
+
+    ---
+
+    - [KB-3D](https://kb-3d.com/store/affiliatepage/1007-kb3d-x-alchemical3d.html?affp=6182) *(Affiliate Partner)*
+    - [West3D](https://west3d.com/?dt_id=Alchemical3D&utm_source=affiliate) *(Affiliate Partner)*
+    - [Fabreeko](https://www.fabreeko.com/)
+    - [3DO](https://3do.dk/)
+    - [LDO Motors](http://ldomotors.com/)
+
+    [:octicons-arrow-right-24: Support & Technical Writing Services](resources/partners.md)
+
+</div>
 
 ***
 *Documentation prepared with AI editorial assistance • Engineered & maintained by Alchemical-3D.*
-
-

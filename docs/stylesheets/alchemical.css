@@ -1,0 +1,280 @@
+/* ==========================================================================
+   Alchemical-3D Brand Theme — MkDocs Material 9.x
+   Locked Tokens: Alchemical3D_Color_Template.md & Alchemical3D_Light_Color_Template.md
+   ========================================================================== */
+
+:root {
+  --alch-pink: #FF3985;
+  --alch-crimson: #C90448;
+  --alch-gradient: linear-gradient(135deg, #FF3985 0%, #C90448 100%);
+  --alch-hero-gradient: linear-gradient(135deg, #141417 0%, #282830 58%, #6B0A2E 88%, #C90448 100%);
+  --alch-slate: #808080;
+  --alch-gunmetal: #595959;
+  --alch-carbon: #696969;
+  --alch-white: #FFFFFF;
+}
+
+/* Dark Slate Scheme (Default — alchemical_dark) */
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #141417;
+  --md-primary-fg-color--light: #282830;
+  --md-primary-fg-color--dark: #0E0E11;
+  --md-primary-bg-color: #F5F5F7;
+  --md-primary-bg-color--light: #B4B4C0;
+
+  --md-accent-fg-color: #FF3985;
+  --md-accent-fg-color--transparent: rgba(255, 57, 133, 0.14);
+  --md-accent-bg-color: #FFFFFF;
+
+  --md-default-bg-color: #1E1E24;
+  --md-default-bg-color--light: #24242C;
+  --md-default-bg-color--lighter: #282830;
+  --md-default-bg-color--lightest: #363642;
+
+  --md-default-fg-color: #F5F5F7;
+  --md-default-fg-color--light: #B4B4C0;
+  --md-default-fg-color--lighter: #9E9EAE;
+  --md-default-fg-color--lightest: #363642;
+
+  --md-code-bg-color: #141417;
+  --md-code-fg-color: #F5F5F7;
+  --md-typeset-a-color: #FF5C9B;
+
+  --alch-card-bg: #282830;
+  --alch-card-hover: #30303B;
+  --alch-card-border: #3E3E4B;
+  --alch-pill-bg: #141417;
+  --alch-pill-text: #F5F5F7;
+}
+
+/* Light Showcase Scheme (alchemical_light) */
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #1E1E24;
+  --md-primary-fg-color--light: #282830;
+  --md-primary-fg-color--dark: #141417;
+  --md-primary-bg-color: #FFFFFF;
+  --md-primary-bg-color--light: #E4E4EA;
+
+  --md-accent-fg-color: #C90448;
+  --md-accent-fg-color--transparent: rgba(201, 4, 72, 0.1);
+  --md-accent-bg-color: #FFFFFF;
+
+  --md-default-bg-color: #FFFFFF;
+  --md-default-bg-color--light: #F5F5F8;
+  --md-default-bg-color--lighter: #EBEBF0;
+  --md-default-bg-color--lightest: #E0E0E8;
+
+  --md-default-fg-color: #24242B;
+  --md-default-fg-color--light: #595959;
+  --md-default-fg-color--lighter: #696969;
+  --md-default-fg-color--lightest: #D8D8E2;
+
+  --md-code-bg-color: #F5F5F8;
+  --md-code-fg-color: #141417;
+  --md-typeset-a-color: #C90448;
+
+  --alch-card-bg: #F8F8FA;
+  --alch-card-hover: #FFFFFF;
+  --alch-card-border: #D8D8E2;
+  --alch-pill-bg: #FFFFFF;
+  --alch-pill-text: #141417;
+}
+
+/* Header & Navigation Bar Accent */
+.md-header {
+  border-bottom: 2px solid var(--alch-pink);
+}
+
+.md-tabs {
+  background-color: #18181D;
+  border-bottom: 1px solid #2E2E38;
+}
+
+.md-tabs__link--active,
+.md-tabs__link:hover {
+  color: var(--alch-pink);
+  opacity: 1;
+}
+
+/* Links & Buttons */
+.md-typeset a:hover {
+  color: var(--alch-pink);
+}
+
+.md-typeset .md-button {
+  border-radius: 8px;
+  font-weight: 600;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.md-typeset .md-button--primary {
+  background: var(--alch-gradient);
+  border-color: var(--alch-pink);
+  color: #FFFFFF;
+}
+
+.md-typeset .md-button--primary:hover {
+  background: var(--alch-crimson);
+  border-color: var(--alch-crimson);
+  color: #FFFFFF;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(255, 57, 133, 0.28);
+}
+
+/* Custom Hero Section (overrides/home.html) */
+.alch-hero {
+  background: var(--alch-hero-gradient);
+  color: #F5F5F7;
+  padding: 3.75rem 1.25rem 3.5rem;
+  border-bottom: 2px solid var(--alch-pink);
+  position: relative;
+  overflow: hidden;
+}
+
+.alch-hero__inner {
+  max-width: 61rem;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.alch-hero__banner {
+  max-width: min(520px, 88%);
+  height: auto;
+  margin: 0 auto 1.25rem;
+  display: block;
+  filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.45));
+}
+
+.alch-hero__motto {
+  font-size: 1.15rem;
+  font-style: italic;
+  color: #FF70A6;
+  font-weight: 600;
+  margin: 0 0 1rem;
+  letter-spacing: 0.01em;
+}
+
+.alch-hero__lead {
+  max-width: 44rem;
+  margin: 0 auto 2rem;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: #E4E4EC;
+}
+
+.alch-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.85rem;
+}
+
+.alch-hero__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.72rem 1.35rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.alch-hero__btn--primary {
+  background: var(--alch-gradient);
+  color: #FFFFFF !important;
+  border: 1px solid var(--alch-pink);
+}
+
+.alch-hero__btn--primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(255, 57, 133, 0.35);
+}
+
+.alch-hero__btn--secondary {
+  background: rgba(20, 20, 23, 0.72);
+  color: #F5F5F7 !important;
+  border: 1px solid rgba(255, 57, 133, 0.55);
+}
+
+.alch-hero__btn--secondary:hover {
+  background: rgba(40, 40, 48, 0.95);
+  border-color: var(--alch-pink);
+  transform: translateY(-2px);
+}
+
+/* Material Grid Cards Customization */
+.md-typeset .grid.cards > ul > li,
+.md-typeset .grid.cards > ol > li {
+  background-color: var(--alch-card-bg);
+  border: 1px solid var(--alch-card-border);
+  border-radius: 12px;
+  transition: border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.md-typeset .grid.cards > ul > li:hover,
+.md-typeset .grid.cards > ol > li:hover {
+  background-color: var(--alch-card-hover);
+  border-color: var(--alch-pink);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+}
+
+/* Status Pills */
+.alch-pill {
+  display: inline-block;
+  padding: 0.16rem 0.58rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  background-color: var(--alch-pill-bg);
+  color: var(--alch-pill-text);
+  border: 1px solid var(--alch-pink);
+  vertical-align: middle;
+}
+
+.alch-pill--crimson {
+  border-color: var(--alch-crimson);
+  color: #FF70A6;
+}
+
+.alch-pill--muted {
+  border-color: var(--alch-slate);
+  color: var(--md-default-fg-color--light);
+}
+
+/* Showcase Images & SVG Diagrams */
+.alch-showcase-img {
+  display: block;
+  margin: 1.25rem auto;
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.alch-diagram-svg {
+  display: block;
+  margin: 1.5rem auto;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid var(--alch-card-border);
+}
+
+/* Color Swatch Table Helpers */
+.alch-swatch {
+  display: inline-block;
+  width: 2.8rem;
+  height: 1.25rem;
+  border-radius: 4px;
+  border: 1px solid #808080;
+  vertical-align: middle;
+}
+
+/* Footer Accent */
+.md-footer {
+  border-top: 1px solid #2E2E38;
+}

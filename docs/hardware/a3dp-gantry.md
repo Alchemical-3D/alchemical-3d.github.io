@@ -1,3 +1,8 @@
+---
+description: Rigid CoreXY gantry assembly featuring milled aluminum constraint plates, 2GT belt routing, MGN12H linear rails, and front-mounted tensioners.
+image: assets/images/img_a3dp/LHSF_Complete.png
+---
+
 # A3DP Gantry Assembly
 
 <span class="alch-pill">Active</span> <span class="alch-pill alch-pill--muted">CoreXY</span> <span class="alch-pill alch-pill--muted">CC BY-NC-SA 4.0</span>

@@ -1,3 +1,8 @@
+---
+description: Swiveling gantry-mounted NEMA 14 + BMG rotational Bowden extruder minimizing PTFE length and Pressure Advance without direct-drive toolhead weight.
+image: assets/images/img_pestle/PestleExploded3_Formatted.png
+---
+
 # Pestle Rotational Bowden
 
 <span class="alch-pill">Beta (Rev 1.2)</span> <span class="alch-pill alch-pill--muted">Rotational Bowden</span> <span class="alch-pill alch-pill--muted">GPL v3.0</span>

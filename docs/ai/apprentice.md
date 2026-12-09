@@ -1,3 +1,8 @@
+---
+description: Pure Python 3.10+ local AI sidecar that filters large files, diffs, logs, and test runs before anything crosses to the cloud — instant on CPU and scalable on local GPUs.
+image: assets/images/ai/flowchart_apprentice.png
+---
+
 # Apprentice — Local AI Sidecar
 
 <span class="alch-pill">r1.1.1 Public Beta</span> <span class="alch-pill alch-pill--muted">Apache 2.0</span> <span class="alch-pill alch-pill--muted">Pure Python 3.10+</span>

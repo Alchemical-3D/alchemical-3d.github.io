@@ -1,3 +1,8 @@
+---
+description: Local-first, zero-telemetry Python 3.10+ AI engineering tools — Apprentice and Homunculus, standalone or paired under Apache 2.0.
+image: assets/images/ai/flowchart_ai_ecosystem.png
+---
+
 # AI Engineering & Local Tooling
 
 Cloud AI coding assistants are great at hard architectural thinking, yet they burn through context limits fast when they have to swallow entire repositories, re-read the same architecture notes every morning, or guess at numbers they never checked.

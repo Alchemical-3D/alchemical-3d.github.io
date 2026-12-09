@@ -1,3 +1,8 @@
+---
+description: Stationary dual-pump remote pneumatic part-cooling unit with Klipper switching between ambient room air and warm chamber air.
+image: assets/images/img_pneuma/Pneuma_Complete_Ext.png
+---
+
 # Pneuma Remote Air Cooling
 
 <span class="alch-pill alch-pill--crimson">Alpha</span> <span class="alch-pill alch-pill--muted">Dual-Pump Pneumatic</span> <span class="alch-pill alch-pill--muted">CC BY-NC-SA 4.0</span>

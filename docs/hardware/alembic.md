@@ -1,3 +1,8 @@
+---
+description: Ultra-lightweight compressed-air CoreXY toolhead delivering pinpoint nozzle cooling through twin 5mm formed aluminum tubes.
+image: assets/images/img_alembic/alembic_face.png
+---
+
 # Alembic Toolhead
 
 <span class="alch-pill alch-pill--crimson">Alpha</span> <span class="alch-pill alch-pill--muted">Compressed Air</span> <span class="alch-pill alch-pill--muted">CC BY-NC-SA 4.0</span>

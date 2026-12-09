@@ -1,3 +1,8 @@
+---
+description: Portable AI co-engineering framework with writable Markdown/Obsidian memory, deterministic disk claim verification, secret firewalls, and Copy-on-Write sandboxing.
+image: assets/images/ai/flowchart_homunculus.png
+---
+
 # Homunculus — AI Memory, Verification & Data Safety
 
 <span class="alch-pill">r1.1.1 Public Beta</span> <span class="alch-pill alch-pill--muted">Apache 2.0</span> <span class="alch-pill alch-pill--muted">Pure Python 3.10+</span>

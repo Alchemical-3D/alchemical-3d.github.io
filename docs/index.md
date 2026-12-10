@@ -121,7 +121,8 @@ Everything under Alchemical-3D stays open-source because of community builders, 
     - [Alchemical-3D Discord](https://discord.gg/aE49DW2xXe)
     - [GitHub Organization](https://github.com/Alchemical-3D)
     - [Printables Profile](https://www.printables.com/@Alchemical3D_390617)
-    - [X / Twitter (`@Alchemical3D`)](https://twitter.com/Alchemical3D)
+    - [X (`@Alchemical3D`)](https://x.com/Alchemical3D)
+    - [Reddit (`r/Alchemical3D`)](https://www.reddit.com/r/Alchemical3D/)
     - [Email (`we@alchemical3d.net`)](mailto:we@alchemical3d.net)
 
 -   :material-handshake-outline:{ .lg .middle } **Active Sponsors & Partners**

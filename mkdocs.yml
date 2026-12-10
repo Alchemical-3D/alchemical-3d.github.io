@@ -109,8 +109,11 @@ extra:
       link: https://www.printables.com/@Alchemical3D_390617
       name: Alchemical-3D on Printables
     - icon: fontawesome/brands/x-twitter
-      link: https://twitter.com/Alchemical3D
-      name: Alchemical-3D on X / Twitter
+      link: https://x.com/Alchemical3D
+      name: Alchemical-3D on X
+    - icon: fontawesome/brands/reddit-alien
+      link: https://www.reddit.com/r/Alchemical3D/
+      name: Alchemical-3D on Reddit
     - icon: fontawesome/solid/mug-hot
       link: https://ko-fi.com/alchemical3d
       name: Support Alchemical-3D on Ko-fi

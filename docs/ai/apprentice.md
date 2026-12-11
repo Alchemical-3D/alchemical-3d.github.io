@@ -5,7 +5,7 @@ image: assets/images/ai/flowchart_apprentice.png
 
 # Apprentice — Local AI Sidecar
 
-<span class="alch-pill">r1.1.1 Public Beta</span> <span class="alch-pill alch-pill--muted">Apache 2.0</span> <span class="alch-pill alch-pill--muted">Pure Python 3.10+</span>
+<span class="alch-pill">r1.2.0 Public Beta</span> <span class="alch-pill alch-pill--muted">Apache 2.0</span> <span class="alch-pill alch-pill--muted">Pure Python 3.10+</span>
 
 **Stretch your cloud AI quota with local file filtering, verified diff reviews, and bounded starter drafts—instant on CPU, and ready to scale with a local GPU.**
 
@@ -40,10 +40,12 @@ Paired `r1.1.0` live cloud sessions (`Live Cloud E2E v4`) recorded **`-31.6%` to
 
 ## Getting Started & Links
 
-- **GitHub Repository:** [github.com/Alchemical-3D/Apprentice](https://github.com/Alchemical-3D/Apprentice)
-- **PyPI Package:** [pypi.org/project/apprentice-mcp](https://pypi.org/project/apprentice-mcp/)
-- **Quick Start Guide:** [APPRENTICE_START_HERE.md](https://github.com/Alchemical-3D/Apprentice/blob/main/APPRENTICE_START_HERE.md)
+- **Latest Official Release:** [Alchemical-3D/Apprentice Releases](https://github.com/Alchemical-3D/Apprentice/releases/latest) *(Recommended — pinned `rX.Y.Z` tag or SHA-256 verified archive)*
+- **Quick-Start & Setup Guide:** [Quick_Start_and_Setup_Guide.md](https://github.com/Alchemical-3D/Apprentice/blob/main/docs/Quick_Start_and_Setup_Guide.md)
+- **AI-Guided Setup Launchpad:** [APPRENTICE_START_HERE.md](https://github.com/Alchemical-3D/Apprentice/blob/main/APPRENTICE_START_HERE.md) *(Release-first `Phase 0`)*
 - **GPU Optimization Guide:** [APPRENTICE_GPU_OPTIMIZATION_GUIDE.md](https://github.com/Alchemical-3D/Apprentice/blob/main/APPRENTICE_GPU_OPTIMIZATION_GUIDE.md)
+- **PyPI Package:** [pypi.org/project/apprentice-mcp](https://pypi.org/project/apprentice-mcp/)
+- **GitHub Repository:** [github.com/Alchemical-3D/Apprentice](https://github.com/Alchemical-3D/Apprentice)
 - **Issues & Feedback:** [GitHub Issue Tracker](https://github.com/Alchemical-3D/Apprentice/issues)
 
 !!! tip "Support Open-Source Tooling"

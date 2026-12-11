@@ -5,7 +5,7 @@ image: assets/images/ai/flowchart_homunculus.png
 
 # Homunculus — AI Memory, Verification & Data Safety
 
-<span class="alch-pill">r1.1.1 Public Beta</span> <span class="alch-pill alch-pill--muted">Apache 2.0</span> <span class="alch-pill alch-pill--muted">Pure Python 3.10+</span>
+<span class="alch-pill">r1.1.2 Public Beta</span> <span class="alch-pill alch-pill--muted">Apache 2.0</span> <span class="alch-pill alch-pill--muted">Pure Python 3.10+</span>
 
 **Stop AI hallucinations, fresh-chat amnesia, and secret leaks with writable Markdown/Obsidian memory, deterministic claim verification, and Copy-on-Write sandboxing.**
 
@@ -48,10 +48,13 @@ Homunculus ships with **8 always-ready Core workflows** (`--packs core`) plus **
 
 ## Getting Started & Links
 
+- **Latest Official Release:** [Alchemical-3D/Homunculus Releases](https://github.com/Alchemical-3D/Homunculus/releases/latest) *(Recommended — pinned `rX.Y.Z` tag or SHA-256 verified archive)*
+- **Quick-Start & Setup Guide:** [Quick_Start_and_Setup_Guide.md](https://github.com/Alchemical-3D/Homunculus/blob/main/docs/Quick_Start_and_Setup_Guide.md)
+- **AI-Guided Setup Launchpad:** [HOMUNCULUS_START_HERE.md](https://github.com/Alchemical-3D/Homunculus/blob/main/HOMUNCULUS_START_HERE.md) *(Release-first `Phase 0`)*
+- **Memory & Obsidian Guide:** [Memory_and_Obsidian_Guide.md](https://github.com/Alchemical-3D/Homunculus/blob/main/docs/Memory_and_Obsidian_Guide.md)
+- **Workflows & Skill Packs Guide:** [Workflows_and_Skill_Packs_Guide.md](https://github.com/Alchemical-3D/Homunculus/blob/main/docs/Workflows_and_Skill_Packs_Guide.md)
+- **PyPI Package:** [pypi.org/project/homunculus-mcp](https://pypi.org/project/homunculus-mcp/)
 - **GitHub Repository:** [github.com/Alchemical-3D/Homunculus](https://github.com/Alchemical-3D/Homunculus)
-- **Start Here Launchpad:** [HOMUNCULUS_START_HERE.md](https://github.com/Alchemical-3D/Homunculus/blob/main/HOMUNCULUS_START_HERE.md)
-- **Architecture & Memory Guide:** [Architecture_and_Memory_Guide.md](https://github.com/Alchemical-3D/Homunculus/blob/main/docs/Architecture_and_Memory_Guide.md)
-- **Data Safety & Packs Guide:** [Data_Safety_and_Packs_Guide.md](https://github.com/Alchemical-3D/Homunculus/blob/main/docs/Data_Safety_and_Packs_Guide.md)
 - **Issues & Feedback:** [GitHub Issue Tracker](https://github.com/Alchemical-3D/Homunculus/issues)
 
 !!! tip "Pair Homunculus with Apprentice"

@@ -20,7 +20,7 @@ Zero-telemetry Python tooling designed to make cloud AI coding assistants faster
 
 <div class="grid cards" markdown>
 
--   :material-cog-outline:{ .lg .middle } **Apprentice — Local AI Sidecar** <span class="alch-pill">r1.1.1 Beta</span>
+-   :material-cog-outline:{ .lg .middle } **Apprentice — Local AI Sidecar** <span class="alch-pill">r1.2.0 Beta</span>
 
     ---
 
@@ -28,7 +28,7 @@ Zero-telemetry Python tooling designed to make cloud AI coding assistants faster
 
     [:octicons-arrow-right-24: Explore Apprentice](ai/apprentice.md) · [GitHub](https://github.com/Alchemical-3D/Apprentice)
 
--   :material-dna:{ .lg .middle } **Homunculus — AI Memory & Verification** <span class="alch-pill">r1.1.1 Beta</span>
+-   :material-dna:{ .lg .middle } **Homunculus — AI Memory & Verification** <span class="alch-pill">r1.1.2 Beta</span>
 
     ---
 

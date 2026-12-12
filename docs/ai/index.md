@@ -17,7 +17,7 @@ We built our AI tooling pillar to solve those exact day-to-day bottlenecks right
 
 <div class="grid cards" markdown>
 
--   :material-cog-outline:{ .lg .middle } **Apprentice** <span class="alch-pill">r1.1.1 Public Beta</span>
+-   :material-cog-outline:{ .lg .middle } **Apprentice** <span class="alch-pill">r1.2.0 Public Beta</span>
 
     ---
 
@@ -30,7 +30,7 @@ We built our AI tooling pillar to solve those exact day-to-day bottlenecks right
 
     [:octicons-arrow-right-24: Read Apprentice Overview](apprentice.md)
 
--   :material-dna:{ .lg .middle } **Homunculus** <span class="alch-pill">r1.1.1 Public Beta</span>
+-   :material-dna:{ .lg .middle } **Homunculus** <span class="alch-pill">r1.1.2 Public Beta</span>
 
     ---
 
@@ -39,6 +39,7 @@ We built our AI tooling pillar to solve those exact day-to-day bottlenecks right
     Stops fresh-chat amnesia and engineering hallucinations with fast SQLite FTS5 Markdown memory, deterministic `VRF` claim verification against live files, secret/PII boundary audits, and Copy-on-Write sandboxing.
 
     - **License:** Apache 2.0
+    - **Package:** [`homunculus-mcp` on PyPI](https://pypi.org/project/homunculus-mcp/)
     - **Packs:** `core` + `studio`, `hardware`, `learning`, `voice`
 
     [:octicons-arrow-right-24: Read Homunculus Overview](homunculus.md)

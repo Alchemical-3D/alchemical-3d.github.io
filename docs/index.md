@@ -26,7 +26,7 @@ Zero-telemetry Python tooling designed to make cloud AI coding assistants faster
 
     Pure Python `3.10+` local helper that filters massive files, diffs, logs, and test runs before anything crosses to the cloud. Starts immediately in `0-GPU` mode on any machine and scales automatically onto local GPUs (`llama.cpp`, LM Studio, or Ollama) while verifying every quote on disk.
 
-    [:octicons-arrow-right-24: Explore Apprentice](ai/apprentice.md) · [GitHub](https://github.com/Alchemical-3D/Apprentice)
+    [:octicons-arrow-right-24: Explore Apprentice](ai/apprentice.md) · [Latest Release](https://github.com/Alchemical-3D/Apprentice/releases/latest) · [GitHub](https://github.com/Alchemical-3D/Apprentice)
 
 -   :material-dna:{ .lg .middle } **Homunculus — AI Memory & Verification** <span class="alch-pill">r1.1.2 Beta</span>
 
@@ -34,7 +34,7 @@ Zero-telemetry Python tooling designed to make cloud AI coding assistants faster
 
     Portable AI co-engineering framework separating read-only core tooling (`CoreGuard`) from `100%` writable Markdown and Obsidian project memory. Stops cold-start amnesia, generates deterministic `VRF` claim receipts against live files, blocks secret leaks, and sandboxes risky scripts.
 
-    [:octicons-arrow-right-24: Explore Homunculus](ai/homunculus.md) · [GitHub](https://github.com/Alchemical-3D/Homunculus)
+    [:octicons-arrow-right-24: Explore Homunculus](ai/homunculus.md) · [Latest Release](https://github.com/Alchemical-3D/Homunculus/releases/latest) · [GitHub](https://github.com/Alchemical-3D/Homunculus)
 
 </div>
 

@@ -23,8 +23,8 @@ Apprentice sits beside your cloud assistant over MCP to handle that heavy liftin
 
 ## Core Capabilities
 
-1. **Instant `0-GPU` Mode on Any Machine:** Pure Python `3.10+` CPU extractors trim exact symbol lookups, crash logs, file outlines, syntax checks, and unit-test receipts in milliseconds. In paired `r1.1.0` live cloud testing on fast models, `0-GPU` cut messy-diff prompt volume by **`-31.0%`** (**`-12.6%`** billed `WTok5x`) while finishing **`12.5%` faster** at `0` GPU calls.
-2. **Automatic Local GPU Scaling:** When a local OpenAI-compatible runtime (`llama.cpp` `llama-server`, LM Studio, or Ollama) is available on loopback, Apprentice scales cleanly into multi-file GPU reads, post-edit diff critiques, and bounded `30`–`80` line drafts.
+1. **Instant `0-GPU` Mode on Turn 1 (Any Machine):** Pure Python `3.10+` CPU extractors stay active on Turn 1 across every cloud model—trimming exact symbol lookups, crash logs, file outlines, syntax checks, and unit-test receipts in milliseconds. In paired live cloud testing (`Live Cloud E2E v4`) on fast models, `0-GPU` cut messy-diff prompt volume by **`-31.0%`** (**`-12.6%`** billed `WTok5x`) while finishing **`12.5%` faster** at `0` GPU calls.
+2. **Automatic Local GPU Scaling (`Tier S` / `M` / `L` — Wave `4` Live):** When a local OpenAI-compatible runtime (`llama.cpp` `llama-server`, LM Studio, or Ollama) is available on loopback, Apprentice auto-calibrates to your GPU: **`Tier S` (`8 GB`)** unlocks `12`-vector verified 1-file GPU reads and diff reviews; **`Tier M` (`12`–`24 GB`)** unlocks 2-slot parallel reads, `<= 8`-file post-edit diff critiques, and bounded `30`–`80` line drafts; and **Wave `4` `Tier L` (`24–32+ GB`)** adds async-only exclusive `deep=True` reasoning, wide `<= 12`-file PR diff reviews, and `<= 130`-line brand-new drafts.
 3. **Disk-Verified Grounding:** Every extracted block and line citation is checked directly against disk before it reaches your main assistant, so local compression doesn't trade away factual accuracy.
 4. **Zero-Dependency Portability:** Runs on pure Python `3.10+` stdlib with zero `pip` dependencies and zero outbound telemetry.
 
@@ -32,7 +32,7 @@ Apprentice sits beside your cloud assistant over MCP to handle that heavy liftin
 
 ## Verified Real-World Benchmarks
 
-Paired `r1.1.0` live cloud sessions (`Live Cloud E2E v4`) recorded **`-31.6%` to `-43.0%`** lower billed weighted token usage (`WTok5x`, **`-47.6%` to `-57.2%`** uncached input) across multi-turn engineering and bounded drafting workflows. Across `498` live daily workstation calls, Apprentice kept **`+9,787,197` net tokens (`95.2%`)** out of cloud context at **`0.01 s`** median latency (`98.3%` anchored).
+Paired live cloud sessions (`Live Cloud E2E v4`) recorded **`-31.6%` to `-43.0%`** lower billed weighted token usage (`WTok5x`, **`-47.6%` to `-57.2%`** uncached input) across multi-turn engineering and bounded drafting workflows, while `498` live daily workstation calls kept **`+9,787,197` net tokens (`95.2%`)** out of cloud context at **`0.01 s`** median latency (`98.3%` anchored). In **`r1.2.0`**, every tier is verified across **`299` offline unit tests**, the **SHA-256 sealed `26`-vector `N=3` regression gate** (`445.92 s` Tier L `Qwen4-35B-A3B` PASS; `588.2 s` Tier M `Gemma 4 26B` PASS), **`12`-vector `Tier S` (`8 GB`)**, **`10/10` `tier_l_benchmark.py`**, and **`6/6` live `D1–D6` cold-agent cloud quota benchmarks** (`-14.9%` to `-15.5%` `WTok5x`, `-36.4%` uncached input vs. OFF).
 
 ![Apprentice Real-World Proof Dashboard](../assets/images/ai/chart_real_world_proof_dashboard.svg){ .alch-diagram-svg }
 

@@ -43,6 +43,7 @@ Homunculus ships with **8 always-ready Core workflows** (`--packs core`) plus **
 - **Deterministic Claim Receipts (`VRF-<12hex>`):** Every quantitative figure, part identifier, pin/port, or calculation in specs, BOMs, and reports can be verified against authoritative source files before shipping.
 - **Multi-Compartment Data Firewall:** Blocks accidental secret exposure (OAuth JSONs, SSH keys, `.env*`, tokens) and enforces strict isolation across distinct client or entity scopes.
 - **Pure Python `3.10+` Stdlib:** Zero `pip` dependencies, zero telemetry, and **Apache License 2.0** for personal and commercial use.
+- **Lean, Verified Runtime:** `4`-tool stdio MCP server (`homunculus_memory`, `homunculus_verify`, `homunculus_audit`, `homunculus_sandbox`) with a compact `3,364 B` `AGENTS.md` rule footprint, verified across **`67` offline unit tests** plus portability and boundary gates.
 
 ---
 

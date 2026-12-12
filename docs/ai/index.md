@@ -23,10 +23,12 @@ We built our AI tooling pillar to solve those exact day-to-day bottlenecks right
 
     **Local AI Sidecar for Quota & Payload Compression**
 
-    Filters large source files, crash logs, git diffs, and test runs locally before your cloud assistant spends tokens on them. Works out of the box on pure CPU (`0-GPU` mode) and scales onto local GPUs via `llama.cpp`, LM Studio, or Ollama.
+    Filters large source files, crash logs, git diffs, and test runs locally before your cloud assistant spends tokens on them. Works out of the box on pure CPU (`0-GPU` mode) and scales across local GPUs (`Tier S` `8 GB` through Wave `4` `Tier L` `24+ GB` async `deep=True`, `<= 12`-file reviews, and `<= 130`-line drafts) via `llama.cpp`, LM Studio, or Ollama.
 
     - **License:** Apache 2.0
+    - **Release:** [Latest Official Release (`r1.2.0`)](https://github.com/Alchemical-3D/Apprentice/releases/latest)
     - **Package:** [`apprentice-mcp` on PyPI](https://pypi.org/project/apprentice-mcp/)
+    - **Tiers:** `0-GPU` + `Tier S` / `M` / `L` (Wave `4`)
 
     [:octicons-arrow-right-24: Read Apprentice Overview](apprentice.md)
 
@@ -39,8 +41,9 @@ We built our AI tooling pillar to solve those exact day-to-day bottlenecks right
     Stops fresh-chat amnesia and engineering hallucinations with fast SQLite FTS5 Markdown memory, deterministic `VRF` claim verification against live files, secret/PII boundary audits, and Copy-on-Write sandboxing.
 
     - **License:** Apache 2.0
+    - **Release:** [Latest Official Release (`r1.1.2`)](https://github.com/Alchemical-3D/Homunculus/releases/latest)
     - **Package:** [`homunculus-mcp` on PyPI](https://pypi.org/project/homunculus-mcp/)
-    - **Packs:** `core` + `studio`, `hardware`, `learning`, `voice`
+    - **Packs:** `core` (`8` skills) + `studio`, `hardware`, `learning`, `voice`
 
     [:octicons-arrow-right-24: Read Homunculus Overview](homunculus.md)
 

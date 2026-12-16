@@ -20,7 +20,7 @@ Zero-telemetry Python tooling designed to make cloud AI coding assistants faster
 
 <div class="grid cards" markdown>
 
--   :material-cog-outline:{ .lg .middle } **Apprentice — Local AI Sidecar** <span class="alch-pill">r1.2.0 Beta</span>
+-   :material-cog-outline:{ .lg .middle } **Apprentice — Local AI Sidecar** <span class="alch-pill">r1.3.0 Beta</span>
 
     ---
 

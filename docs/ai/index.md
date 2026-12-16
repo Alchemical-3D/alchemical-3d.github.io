@@ -17,7 +17,7 @@ We built our AI tooling pillar to solve those exact day-to-day bottlenecks right
 
 <div class="grid cards" markdown>
 
--   :material-cog-outline:{ .lg .middle } **Apprentice** <span class="alch-pill">r1.2.0 Public Beta</span>
+-   :material-cog-outline:{ .lg .middle } **Apprentice** <span class="alch-pill">r1.3.0 Public Beta</span>
 
     ---
 
@@ -26,7 +26,7 @@ We built our AI tooling pillar to solve those exact day-to-day bottlenecks right
     Filters large source files, crash logs, git diffs, and test runs locally before your cloud assistant spends tokens on them. Works out of the box on pure CPU (`0-GPU` mode) and scales across local GPUs (`Tier S` `8 GB` through Wave `4` `Tier L` `24+ GB` async `deep=True`, `<= 12`-file reviews, and `<= 130`-line drafts) via `llama.cpp`, LM Studio, or Ollama.
 
     - **License:** Apache 2.0
-    - **Release:** [Latest Official Release (`r1.2.0`)](https://github.com/Alchemical-3D/Apprentice/releases/latest)
+    - **Release:** [Latest Official Release (`r1.3.0`)](https://github.com/Alchemical-3D/Apprentice/releases/latest)
     - **Package:** [`apprentice-mcp` on PyPI](https://pypi.org/project/apprentice-mcp/)
     - **Tiers:** `0-GPU` + `Tier S` / `M` / `L` (Wave `4`)
 

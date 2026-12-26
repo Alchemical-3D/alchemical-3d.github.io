@@ -32,18 +32,18 @@ We built our AI tooling pillar to solve those exact day-to-day bottlenecks right
 
     [:octicons-arrow-right-24: Read Apprentice Overview](apprentice.md)
 
--   :material-dna:{ .lg .middle } **Homunculus** <span class="alch-pill">r1.1.2 Public Beta</span>
+-   :material-dna:{ .lg .middle } **Homunculus** <span class="alch-pill">r2.1.0 Pi-First</span>
 
     ---
 
-    **Writable Obsidian Memory, Verification & Data Firewall**
+    **Writable Obsidian Memory, Verification, Prompt-Forge & Data Firewall**
 
-    Stops fresh-chat amnesia and engineering hallucinations with fast SQLite FTS5 Markdown memory, deterministic `VRF` claim verification against live files, secret/PII boundary audits, and Copy-on-Write sandboxing.
+    Stops fresh-chat amnesia and engineering hallucinations with primary `0 VRAM` CPU Nomic + SQLite FTS5 Markdown memory, deterministic `VRF` claim verification against live files, interactive `/prompt-forge`, secret/PII boundary audits, and Copy-on-Write sandboxing.
 
     - **License:** Apache 2.0
-    - **Release:** [Latest Official Release (`r1.1.2`)](https://github.com/Alchemical-3D/Homunculus/releases/latest)
+    - **Release:** [Latest Official Release (`r2.1.0`)](https://github.com/Alchemical-3D/Homunculus/releases/latest)
     - **Package:** [`homunculus-mcp` on PyPI](https://pypi.org/project/homunculus-mcp/)
-    - **Packs:** `core` (`8` skills) + `studio`, `hardware`, `learning`, `voice`
+    - **Packs:** `core` (`6` skills incl. `prompt-forge`) + `memory`, `studio`, `hardware`
 
     [:octicons-arrow-right-24: Read Homunculus Overview](homunculus.md)
 

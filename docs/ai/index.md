@@ -32,7 +32,7 @@ We built our AI tooling pillar to solve those exact day-to-day bottlenecks right
 
     [:octicons-arrow-right-24: Read Apprentice Overview](apprentice.md)
 
--   :material-dna:{ .lg .middle } **Homunculus** <span class="alch-pill">r2.1.0 Pi-First</span>
+-   :material-dna:{ .lg .middle } **Homunculus** <span class="alch-pill">r2.1.1 Pi-First</span>
 
     ---
 
@@ -41,7 +41,7 @@ We built our AI tooling pillar to solve those exact day-to-day bottlenecks right
     Stops fresh-chat amnesia and engineering hallucinations with primary `0 VRAM` CPU Nomic + SQLite FTS5 Markdown memory, deterministic `VRF` claim verification against live files, interactive `/prompt-forge`, secret/PII boundary audits, and Copy-on-Write sandboxing.
 
     - **License:** Apache 2.0
-    - **Release:** [Latest Official Release (`r2.1.0`)](https://github.com/Alchemical-3D/Homunculus/releases/latest)
+    - **Release:** [Latest Official Release (`r2.1.1`)](https://github.com/Alchemical-3D/Homunculus/releases/latest)
     - **Package:** [`homunculus-mcp` on PyPI](https://pypi.org/project/homunculus-mcp/)
     - **Packs:** `core` (`6` skills incl. `prompt-forge`) + `memory`, `studio`, `hardware`
 

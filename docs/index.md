@@ -28,7 +28,7 @@ Zero-telemetry Python tooling designed to make cloud AI coding assistants faster
 
     [:octicons-arrow-right-24: Explore Apprentice](ai/apprentice.md) · [Latest Release](https://github.com/Alchemical-3D/Apprentice/releases/latest) · [GitHub](https://github.com/Alchemical-3D/Apprentice)
 
--   :material-dna:{ .lg .middle } **Homunculus — AI Memory & Verification** <span class="alch-pill">r2.1.0</span>
+-   :material-dna:{ .lg .middle } **Homunculus — AI Memory & Verification** <span class="alch-pill">r2.1.1</span>
 
     ---
 

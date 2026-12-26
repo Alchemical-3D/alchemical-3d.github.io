@@ -5,7 +5,7 @@ image: assets/images/ai/flowchart_homunculus.png
 
 # Homunculus — AI Memory, Verification & Data Safety
 
-<span class="alch-pill">r2.1.0 Pi-First</span> <span class="alch-pill alch-pill--muted">Apache 2.0</span> <span class="alch-pill alch-pill--muted">Pure Python 3.10+</span>
+<span class="alch-pill">r2.1.1 Pi-First</span> <span class="alch-pill alch-pill--muted">Apache 2.0</span> <span class="alch-pill alch-pill--muted">Pure Python 3.10+</span>
 
 **Stop AI hallucinations, fresh-chat amnesia, and secret leaks with writable Markdown/Obsidian memory, deterministic claim verification, and Copy-on-Write sandboxing.**
 
@@ -23,7 +23,7 @@ Homunculus fixes that by separating read-only core runtime tooling (`CoreGuard`)
 
 ## Core Engineering Workflows & Modular Packs
 
-Homunculus `r2.1.0` (Pi-first `v2`) ships with **6 always-ready Core workflows** (`--packs core`) plus **3 optional drop-in packs**, so you only install the domain tools your projects actually use.
+Homunculus `r2.1.1` (Pi-first `v2`, with live-verified Antigravity support on Linux and contract + 7-cell Cross-OS CI verified Cursor and Generic layouts) ships with **6 always-ready Core workflows** (`--packs core`) plus **3 optional packs**, so you only install the domain tools your projects actually use.
 
 ![Homunculus Workflows and Modular Packs](../assets/images/ai/diagram_workflows_and_packs.svg){ .alch-diagram-svg }
 
@@ -42,13 +42,13 @@ Homunculus `r2.1.0` (Pi-first `v2`) ships with **6 always-ready Core workflows**
 - **Deterministic Claim Receipts (`VRF-<12hex>`):** Every quantitative figure, part identifier, pin/port, or calculation in specs, BOMs, and reports can be verified against authoritative source files before shipping.
 - **Multi-Compartment Data Firewall:** Blocks accidental secret exposure (OAuth JSONs, SSH keys, `.env*`, tokens) and enforces strict isolation across distinct client or entity scopes.
 - **Pure Python `3.10+` Stdlib:** Zero `pip` dependencies, zero telemetry, and **Apache License 2.0** for personal and commercial use.
-- **Lean, Verified Runtime:** `4`-tool stdio MCP server (`homunculus_memory`, `homunculus_verify`, `homunculus_audit`, `homunculus_sandbox`) + native Pi extension (`clients/pi/`) with a compact `2,871 B` `AGENTS.md` rule footprint, verified across **`125` offline unit tests** plus portability and boundary gates.
+- **Lean, Verified Runtime:** `4`-tool stdio MCP server (`homunculus_memory`, `homunculus_verify`, `homunculus_audit`, `homunculus_sandbox`) + native Pi extension (`clients/pi/`) with a compact `AGENTS.md` rule budget (`<= 3,500 B`), verified across **`128` offline unit tests** plus Cross-OS CI, portability, and boundary gates.
 
 ---
 
 ## Getting Started & Links
 
-- **Latest Official Release:** [Alchemical-3D/Homunculus Releases](https://github.com/Alchemical-3D/Homunculus/releases/latest) *(Recommended — pinned `r2.1.0` tag or SHA-256 verified archive)*
+- **Latest Official Release:** [Alchemical-3D/Homunculus Releases](https://github.com/Alchemical-3D/Homunculus/releases/latest) *(Recommended — pinned `r2.1.1` tag or SHA-256 verified archive)*
 - **Quick-Start & Setup Guide:** [Quick_Start_and_Setup_Guide.md](https://github.com/Alchemical-3D/Homunculus/blob/main/docs/Quick_Start_and_Setup_Guide.md)
 - **Commands & Reference Guide:** [Commands_and_Reference_Guide.md](https://github.com/Alchemical-3D/Homunculus/blob/main/docs/Commands_and_Reference_Guide.md)
 - **Memory & Obsidian Guide:** [Memory_and_Obsidian_Guide.md](https://github.com/Alchemical-3D/Homunculus/blob/main/docs/Memory_and_Obsidian_Guide.md)

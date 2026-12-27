@@ -1,15 +1,15 @@
 ---
-description: Pure Python 3.10+ local AI sidecar that filters large files, diffs, logs, and test runs before anything crosses to the cloud — instant on CPU and scalable on local GPUs.
+description: Pure Python 3.10+ local AI sidecar that filters large files, diffs, logs, and test runs before anything crosses to the cloud, instant on CPU and scalable on local GPUs.
 image: assets/images/ai/flowchart_apprentice.png
 ---
 
 # Apprentice — Local AI Sidecar
 
-<span class="alch-pill">r1.4.0 Public Beta</span> <span class="alch-pill alch-pill--muted">Apache 2.0</span> <span class="alch-pill alch-pill--muted">Pure Python 3.10+</span>
+<span class="alch-pill">r1.4.2 Pi-First</span> <span class="alch-pill alch-pill--muted">Apache 2.0</span> <span class="alch-pill alch-pill--muted">Pure Python 3.10+</span>
 
-**Stretch your cloud AI quota with local file filtering, verified diff reviews, and bounded starter drafts—instant on CPU, and ready to scale with a local GPU.**
+**Stretch your cloud AI quota with local file filtering, verified diff reviews, and bounded starter drafts, instant on CPU and ready to scale with a local GPU.**
 
-![Apprentice — How It Works](../assets/images/ai/flowchart_apprentice.png){ .alch-showcase-img }
+![Apprentice r1.4.2 Overview](../assets/images/ai/apprentice_hero_card.svg){ .alch-diagram-svg }
 
 ---
 
@@ -17,33 +17,39 @@ image: assets/images/ai/flowchart_apprentice.png
 
 Most of the tokens a cloud AI assistant burns are not spent solving hard design problems. They get chewed up reading huge files just to locate 20 relevant lines, scanning noisy crash logs, or checking routine syntax and unit tests.
 
-Apprentice sits beside your cloud assistant over MCP or the native Pi ExtensionAPI to handle that heavy lifting locally. It shrinks verbose logs, doc extracts, and code outlines by **`87.0%`–`99.6%`** before anything crosses to the cloud, cutting billed cloud quota by **up to `43.0%`** (**up to `57.2%`** uncached input in paired live cloud E2E) while verifying every quoted span verbatim on disk in under `1 ms`.
+Apprentice sits beside your cloud assistant via the native Pi ExtensionAPI (`clients/pi/`) or standard `stdio` MCP to handle that heavy lifting locally. Across matched whole-suite `pi_e2e` benchmarks (`170/170` valid trials PASS, `0` drift), it cuts cumulative paid cloud spend by **`-36.0%`** (`0-GPU`) to **`-38.3%`** (`GPU`) in real USD on GPT-6 Astra and cuts cloud quota by **`-32.2%`** (`0-GPU`) to **`-27.8%`** (`GPU`) on Gemini Neon, while keeping every quoted span verbatim-verified on disk.
 
 ---
 
 ## Core Capabilities
 
-1. **Instant `0-GPU` Mode on Turn 1 (Any Machine):** Pure Python `3.10+` CPU extractors stay active on Turn 1 across every cloud model—trimming exact symbol lookups, folder/glob outlines, `250 KB` crash logs (`-99.6%`), noisy command outputs, syntax checks, and unit-test receipts in sub-millisecond time (`0.50 ms` `BASE-V1` geomean; `0.074–0.080 ms` Pi fast paths), plus a standalone headless CLI (`apprentice batch` and `apprentice digest`).
-2. **Automatic Local GPU Scaling (`Tier S` / `M` / `L`) & Opt-In Async Push:** When a local OpenAI-compatible runtime (`llama.cpp` `llama-server`, LM Studio, or Ollama) is available on loopback, Apprentice auto-calibrates to your GPU—from `Tier S` (`8 GB`) single-file reads/reviews through `Tier M` (`12–24 GB`) and `Tier L` (`24–32+ GB`) multi-slot semantic reads, PR reviews, bounded drafts, async `deep=True`, opt-in zero-poll async push (`5.72 ms` RTT), and silent split-compute speculative reviews (`99.8%` live dual-GPU overlap).
-3. **Disk-Verified Grounding:** Every extracted block and line citation is checked directly against disk before it reaches your main assistant, so local compression doesn't trade away factual accuracy.
-4. **Zero-Dependency Portability:** Runs on pure Python `3.10+` stdlib with zero `pip` dependencies and zero outbound telemetry.
+1. **Instant `0-GPU` Mode on Turn 1 (Any Machine):** Pure Python `3.10+` CPU tools stay active from Turn 1 across every model, handling deterministic AST outlines, targeted symbol extraction, noisy `bash_sieve` log compaction, syntax/secret checks (`< 250 ms`), and compact unit-test receipts (`<= 250 B`), plus a standalone headless CLI (`apprentice batch` and `apprentice digest`).
+2. **Automatic Local GPU Scaling (`Tier S` / `M` / `L`) & Cancellation:** When a local OpenAI-compatible runtime (`llama.cpp` `llama-server`, LM Studio, or Ollama) runs on `127.0.0.1`, Apprentice auto-calibrates VRAM, context, and slots across `Tier S` (`8 GiB`), `Tier M` (`12–24 GiB`), and `Tier L` (`24–32+ GiB`), unlocking grounded multi-file Q&A, compound `gpu+tests+validators` diff reviews, bounded file drafting, async `deep=True`, and socket-abortable request cancellation.
+3. **Native Pi Extension (`clients/pi/`) & Turn-Boundary Coalescing:** Isolated `~/.cache/apprentice-pi` runtime with zero-token status telemetry, non-blocking turn-boundary delivery for background jobs and split-compute review alerts, shared burst gating for single-slot GPUs, and automatic wider fast paths for high-context (`>= 128K`) local primary models while leaving cloud `4 KB` floors intact.
+4. **Disk-Verified Grounding & Zero Dependencies:** Runs strictly on Python `3.10+` stdlib with zero `pip` installs, zero outbound telemetry, loopback-only networking, and verbatim line verification backed by the `SHA-256` sealed `BASE-V1` floor (`100.0%` VRF, `0` leaks).
+
+![How Apprentice Works](../assets/images/ai/diagram_how_apprentice_works.svg){ .alch-diagram-svg }
 
 ---
 
-## Verified Real-World Benchmarks
+## Verified Whole-Suite Benchmarks
 
-In **`r1.4.0`**, every tier is verified across **`476` offline unit tests** and the standalone **`Alchemical-Benchmarks`** `SHA-256` sealed Dual-Scorecard (`BASE-V1` + `STRESS-V1` + `12`-step `D2D`): **`0-GPU` `8/8` `BASE-V1` PASS** (`0.50 ms` geomean, `0.0` sigma), **`Tier M` `14/14` `BASE-V1` PASS** (`82.92` `STRESS-V1`), **`Tier L` 1×GPU `15/15` `BASE-V1` PASS** (`84.30` `STRESS-V1`, `+2.93%` efficiency, `3.57×` Warm-KV), and **`Tier L` 2×GPU 3-slot `15/15` `BASE-V1` PASS** (`88.81` `STRESS-V1`, `100%` `ST-DRAFT`). Native Pi async E2E achieves **`99.8%` live dual-GPU overlap** (`5.72 ms` push RTT, `6/6` silent Track 2 reviews, `0` orphans), **`486` live daily workstation calls** saved **`+10,034,729` net tokens (`93.7%` net, `99.2%` VRF, `0` errors)**, and paired live cloud E2E v4 recorded **`-31.6%` to `-43.0%` billed `WTok5x`** (**`-47.6%` to `-57.2%`** uncached input).
+In **`r1.4.2`**, Apprentice passes **`496/496` offline unit tests** (`python3 -B -m unittest discover -s tests`) and tracks strictly matched whole-suite cumulative totals in **[Alchemical-Benchmarks](https://github.com/Alchemical-3D/Alchemical-Benchmarks)** (paid cloud billing and `$0` local split-compute strictly separated, zero micro-slices):
 
-![Apprentice Real-World Proof Dashboard](../assets/images/ai/chart_real_world_proof_dashboard.svg){ .alch-diagram-svg }
+- **Paid Cloud · GPT-6 Astra (Real USD):** **`-36.0%`** (`0-GPU`) · **`-38.3%`** (`GPU`) · **`-33.0%`** (`Full Stack`) · Peak Context **`-41.8%`**
+- **Paid Cloud · Gemini Neon (Total Quota):** **`-32.2%`** (`0-GPU`) · **`-27.8%`** (`GPU`) · **`-27.6%`** (`Full Stack`) · Peak Context **`-64.1%`**
+- **Local Model · Split-Compute (`$0` Local):** **`-43.8%`** (`0-GPU`) · **`-37.8%`** (`GPU`) · **`-37.2%`** (`Full Stack`) · Peak Context **`-61.5%`**
+- **Sealed Local Floor (`packs/apprentice_local`, `N=3`):** **`15/15` `BASE-V1` PASS** (`100.0%` VRF, `100.0%` Recall, `0` secret leaks/symlink escapes/overwrites), **`84.3 / 100`** `STRESS-V1` headroom, and **`42.4%`** smaller `BASE-V1` wire payload (`12.3 KB -> 7.1 KB`).
 
 ---
 
 ## Getting Started & Links
 
-- **Latest Official Release:** [Alchemical-3D/Apprentice Releases](https://github.com/Alchemical-3D/Apprentice/releases/latest) *(Recommended — pinned `rX.Y.Z` tag or SHA-256 verified archive)*
+- **Latest Official Release:** [Alchemical-3D/Apprentice Releases](https://github.com/Alchemical-3D/Apprentice/releases/latest) *(Recommended — pinned `r1.4.2` tag or SHA-256 verified archive)*
 - **Quick-Start & Setup Guide:** [Quick_Start_and_Setup_Guide.md](https://github.com/Alchemical-3D/Apprentice/blob/main/docs/Quick_Start_and_Setup_Guide.md)
-- **AI-Guided Setup Launchpad:** [APPRENTICE_START_HERE.md](https://github.com/Alchemical-3D/Apprentice/blob/main/APPRENTICE_START_HERE.md) *(Release-first `Phase 0`)*
-- **GPU Optimization Guide:** [APPRENTICE_GPU_OPTIMIZATION_GUIDE.md](https://github.com/Alchemical-3D/Apprentice/blob/main/APPRENTICE_GPU_OPTIMIZATION_GUIDE.md)
+- **Local GPU Tuning Guide:** [Local_GPU_Tuning_Guide.md](https://github.com/Alchemical-3D/Apprentice/blob/main/docs/Local_GPU_Tuning_Guide.md)
+- **Benchmarks & Savings Explained:** [Benchmarks_and_Savings_Explained.md](https://github.com/Alchemical-3D/Apprentice/blob/main/docs/Benchmarks_and_Savings_Explained.md)
+- **Upgrade & Rollback Guide:** [APPRENTICE_UPDATE.md](https://github.com/Alchemical-3D/Apprentice/blob/main/APPRENTICE_UPDATE.md)
 - **PyPI Package:** [pypi.org/project/apprentice-mcp](https://pypi.org/project/apprentice-mcp/)
 - **GitHub Repository:** [github.com/Alchemical-3D/Apprentice](https://github.com/Alchemical-3D/Apprentice)
 - **Issues & Feedback:** [GitHub Issue Tracker](https://github.com/Alchemical-3D/Apprentice/issues)

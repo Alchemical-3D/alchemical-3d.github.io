@@ -20,15 +20,15 @@ Zero-telemetry Python tooling designed to make cloud AI coding assistants faster
 
 <div class="grid cards" markdown>
 
--   :material-cog-outline:{ .lg .middle } **Apprentice — Local AI Sidecar** <span class="alch-pill">r1.4.2 Pi-First</span>
+-   :material-cog-outline:{ .lg .middle } **Apprentice — Local AI Sidecar** <span class="alch-pill">r2.0.0 Pi-First</span>
 
     ---
 
-    Pure Python `3.10+` local helper that filters massive files, diffs, logs, and test runs before anything crosses to the cloud. Starts immediately in `0-GPU` mode on any machine and scales automatically onto local GPUs (`llama.cpp`, LM Studio, or Ollama) while verifying every quote on disk.
+    Clean-sheet pure Python `3.10+` sidecar (`2,198` LOC, `0` pip deps) that cuts AI quota spend and wall-clock wait time with `<10 ms` deterministic `0-GPU` sieving, edit-safe native reads, and optional local GPU offload (`GPU-S / M / L` expanding next in `r2.1.0`).
 
     [:octicons-arrow-right-24: Explore Apprentice](ai/apprentice.md) · [Latest Release](https://github.com/Alchemical-3D/Apprentice/releases/latest) · [GitHub](https://github.com/Alchemical-3D/Apprentice)
 
--   :material-dna:{ .lg .middle } **Homunculus — AI Memory & Verification** <span class="alch-pill">r2.1.1</span>
+-   :material-dna:{ .lg .middle } **Homunculus — AI Memory & Verification** <span class="alch-pill">r2.1.2</span>
 
     ---
 

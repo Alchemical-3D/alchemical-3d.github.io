@@ -17,22 +17,22 @@ We built our AI tooling pillar to solve those exact day-to-day bottlenecks right
 
 <div class="grid cards" markdown>
 
--   :material-cog-outline:{ .lg .middle } **Apprentice** <span class="alch-pill">r1.4.2 Pi-First</span>
+-   :material-cog-outline:{ .lg .middle } **Apprentice** <span class="alch-pill">r2.0.0 Pi-First</span>
 
     ---
 
-    **Local AI Sidecar for Quota & Payload Compression**
+    **Clean-Sheet `0-GPU` Sidecar for Lower Quota & Faster Runs**
 
-    Filters large source files, crash logs, git diffs, and test runs locally before your cloud assistant spends tokens on them. Works immediately on pure CPU (`0-GPU` mode) and scales across local GPUs (`Tier S` `8 GB` through `Tier L` `24–32+ GB` async `deep=True`, request cancellation, turn-boundary async coalescing, and split-compute review) via `llama.cpp`, LM Studio, or Ollama, with official Pi-first (`clients/pi/`) integration plus portable `stdio` MCP and CLI support.
+    Cuts cloud AI cost, context bloat, and wall-clock wait time locally with `<10 ms` deterministic log/test/path sieving, edit-safe native reads, and fail-closed secret containment (`2,198` LOC pure Python `3.10+` stdlib, `1` Pi tool). Includes early single-flight local GPU support (`llama.cpp`, LM Studio, Ollama) with full `GPU-S / M / L` tier expansion next up in `r2.1.0`.
 
     - **License:** Apache 2.0
-    - **Release:** [Latest Official Release (`r1.4.2`)](https://github.com/Alchemical-3D/Apprentice/releases/latest)
-    - **Package:** [`apprentice-mcp` on PyPI](https://pypi.org/project/apprentice-mcp/)
-    - **Tiers:** `0-GPU` + `Tier S` / `M` / `L` (Pi-First, MCP & CLI)
+    - **Release:** [Latest Official Release (`r2.0.0`)](https://github.com/Alchemical-3D/Apprentice/releases/latest)
+    - **Roadmap:** [`r2.1.0` `GPU-S / M / L` -> `r2.2.0` Multi-Harness](https://github.com/Alchemical-3D/Apprentice/blob/main/ROADMAP.md)
+    - **Surfaces:** Pi-First (`clients/pi/`), MCP `stdio`, Headless CLI
 
     [:octicons-arrow-right-24: Read Apprentice Overview](apprentice.md)
 
--   :material-dna:{ .lg .middle } **Homunculus** <span class="alch-pill">r2.1.1 Pi-First</span>
+-   :material-dna:{ .lg .middle } **Homunculus** <span class="alch-pill">r2.1.2 Pi-First</span>
 
     ---
 
@@ -41,7 +41,7 @@ We built our AI tooling pillar to solve those exact day-to-day bottlenecks right
     Stops fresh-chat amnesia and engineering hallucinations with primary `0 VRAM` CPU Nomic + SQLite FTS5 Markdown memory, deterministic `VRF` claim verification against live files, interactive `/prompt-forge`, secret/PII boundary audits, and Copy-on-Write sandboxing.
 
     - **License:** Apache 2.0
-    - **Release:** [Latest Official Release (`r2.1.1`)](https://github.com/Alchemical-3D/Homunculus/releases/latest)
+    - **Release:** [Latest Official Release (`r2.1.2`)](https://github.com/Alchemical-3D/Homunculus/releases/latest)
     - **Package:** [`homunculus-mcp` on PyPI](https://pypi.org/project/homunculus-mcp/)
     - **Packs:** `core` (`6` skills incl. `prompt-forge`) + `memory`, `studio`, `hardware`
 
